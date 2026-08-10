@@ -7,7 +7,7 @@
 server {
     listen 80;
     listen [::]:80;
-    server_name domain.com;
+    server_name edu.bolotbekov.kg;
 
     root /var/www/kalysedu;   # = DEPLOY_PATH
     index index.html;
