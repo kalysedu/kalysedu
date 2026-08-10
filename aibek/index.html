@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aibek — Frontend разработчик</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav__logo">Aibek</div>
+    <nav>
+      <ul class="nav__links">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#skills">Навыки</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero__avatar" src="images/avatar.svg" alt="Аватар Aibek" width="140" height="140">
+      <h1>Привет, я Aibek</h1>
+      <p class="hero__subtitle">Верстаю сайты, которые быстро грузятся и приятно выглядят.</p>
+      <a href="#projects" class="btn">Смотреть проекты</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>Обо мне</h2>
+      <p>
+        Учусь на курсе верстальщиков. Люблю чистый HTML, аккуратный CSS
+        и немного JS для интерактива. Эта страница — пример моего проекта
+        в общем репозитории курса: папка <code>aibek/</code>, свои
+        <code>css</code>, <code>js</code> и <code>images</code> внутри.
+      </p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Навыки</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3 / Flexbox / Grid</li>
+        <li>JavaScript</li>
+        <li>Адаптивная вёрстка</li>
+        <li>Git</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Проекты</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Лендинг кофейни</h3>
+          <p>Одностраничный сайт с меню и формой брони столика.</p>
+        </article>
+        <article class="card">
+          <h3>Портфолио фотографа</h3>
+          <p>Галерея на CSS Grid с лайтбоксом на чистом JS.</p>
+        </article>
+        <article class="card">
+          <h3>Погодное приложение</h3>
+          <p>Верстка интерфейса + запрос к публичному API.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Контакты</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Имя" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Сообщение" rows="4"></textarea>
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Aibek. Учебный проект курса верстальщиков.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
