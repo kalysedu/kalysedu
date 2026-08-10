@@ -1,0 +1,20 @@
+# Пример конфига nginx для сайта курса.
+# Скопировать на сервер в /etc/nginx/sites-available/, поправить domain.com
+# и DEPLOY_PATH (должен совпадать с DEPLOY_PATH из секретов GitHub Actions),
+# затем: ln -s .../sites-available/kalysedu.conf /etc/nginx/sites-enabled/
+# и `nginx -t && systemctl reload nginx`.
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name domain.com;
+
+    root /var/www/kalysedu;   # = DEPLOY_PATH
+    index index.html;
+
+    # список папок учеников на domain.com/
+    location / {
+        autoindex on;
+        try_files $uri $uri/ =404;
+    }
+}
