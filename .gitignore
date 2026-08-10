@@ -4,3 +4,6 @@ node_modules/
 *.log
 .vscode/
 .idea/
+
+# генерируется автоматически перед деплоем (scripts/generate-index.sh)
+/index.html

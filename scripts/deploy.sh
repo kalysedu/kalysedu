@@ -29,6 +29,9 @@ for dir in */ ; do
   fi
 done
 
+echo "Генерирую корневой index.html со списком папок..."
+./scripts/generate-index.sh
+
 echo "Создаю папку назначения на сервере (если нет)..."
 ssh "${SSH_OPTS[@]}" "$SERVER_USER@$SERVER_HOST" "mkdir -p '$DEPLOY_PATH'"
 

@@ -32,6 +32,9 @@ jobs:
             fi
           done
 
+      - name: Generate root index.html (список папок)
+        run: ./scripts/generate-index.sh
+
       - name: Deploy via rsync
         env:
           SERVER_HOST: ${{ secrets.SERVER_HOST }}
