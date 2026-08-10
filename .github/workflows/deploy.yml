@@ -24,9 +24,14 @@ jobs:
 
       - name: Check that every folder has index.html
         run: |
+          EXCLUDE=(.git .github scripts nginx node_modules)
           for dir in */ ; do
             name="${dir%/}"
-            [ "$name" = ".github" ] && continue
+            skip=0
+            for ex in "${EXCLUDE[@]}"; do
+              [ "$name" = "$ex" ] && skip=1 && break
+            done
+            [ "$skip" = 1 ] && continue
             if [ ! -f "$dir/index.html" ]; then
               echo "::warning::Папка '$name' не содержит index.html — по адресу /$name/ будет пусто"
             fi
